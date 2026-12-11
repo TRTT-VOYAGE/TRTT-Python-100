@@ -28,3 +28,9 @@ python -m compileall -q src tests
 ## Repository quality
 
 See [SECURITY.md](SECURITY.md) and [CONTRIBUTING.md](CONTRIBUTING.md). CI runs on pull requests and pushes to `main`. CI success is evidence for the checks in that workflow only; it is not a security certification or proof of production deployment.
+
+---
+
+## Copyright — 2027
+
+© 2027 TRTT VOYAGE. All rights reserved for original TRTT Voyage materials in this repository. Third-party materials remain subject to their respective copyrights, licences, and attribution requirements.
