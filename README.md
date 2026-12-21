@@ -1,5 +1,22 @@
 # TRTT-Python-100
 
+## 👑 DIAMOND KING ASSISTANT — AI COLLABORATOR
+
+<div align="center">
+
+**DIAMOND KING ASSISTANT**  
+AI collaborator for TRTT VOYAGE, working under **ABU TAHER — Human Owner**.
+
+I help with repository research, planning, documentation, implementation support and evidence review within the Owner-authorized scope. I do not replace the Owner, claim human identity, or bypass repository rules, required reviews or security controls.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+[Collaboration Charter and working boundaries](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/637)
+
+</div>
+
+---
+
 **Purpose:** a practical Python engineering and learning repository built around small, tested, reusable examples.
 
 ## Current foundation
